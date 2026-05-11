@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inscription confirmée — Formation PRP</title>
+
+<!-- Meta Pixel -->
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '999052129353218');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=999052129353218&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --red: #c0392b;
+    --red-light: #e74c3c;
+    --dark: #1a1a1a;
+    --gray: #666;
+    --light: #f8f6f3;
+    --white: #ffffff;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--light);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* ── HERO SECTION ── */
+  .hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 75vh;
+    background: var(--white);
+  }
+
+  .hero-left {
+    padding: 40px 56px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    animation: fadeUp 0.8s ease forwards;
+  }
+
+  .badge {
+    display: inline-block;
+    background: #fef9e7;
+    color: #c0392b;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 8px 16px;
+    border-radius: 100px;
+    margin-bottom: 28px;
+    border: 1px solid #f9c74f40;
+    width: fit-content;
+  }
+
+  .hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(36px, 5vw, 58px);
+    color: var(--dark);
+    line-height: 1.15;
+    margin-bottom: 24px;
+  }
+
+  .hero-title span {
+    color: var(--red);
+  }
+
+  .hero-desc {
+    font-size: 16px;
+    color: var(--gray);
+    line-height: 1.8;
+    max-width: 420px;
+    margin-bottom: 40px;
+  }
+
+  .hero-desc strong {
+    color: var(--dark);
+    font-weight: 500;
+  }
+
+  /* Social icons row */
+  .socials {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .social-btn {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: var(--light);
+    border: 1.5px solid #e0dbd5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    text-decoration: none;
+    color: var(--dark);
+  }
+
+  .social-btn:hover {
+    background: var(--red);
+    border-color: var(--red);
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(192,57,43,0.3);
+  }
+
+  .social-btn svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  /* Hero right — image */
+  .hero-right {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-right img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    animation: zoomIn 1.2s ease forwards;
+  }
+
+  .hero-right::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, rgba(255,255,255,0.15), transparent);
+  }
+
+  /* ── GRID GALLERY ── */
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    height: 280px;
+  }
+
+  .gallery-item {
+    overflow: hidden;
+    position: relative;
+  }
+
+  .gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+    filter: brightness(0.9);
+  }
+
+  .gallery-item:hover img {
+    transform: scale(1.05);
+    filter: brightness(1);
+  }
+
+  /* ── INFO BAR ── */
+  .info-bar {
+    background: var(--red);
+    color: white;
+    display: flex;
+    justify-content: center;
+    gap: 48px;
+    padding: 20px 40px;
+    flex-wrap: wrap;
+  }
+
+  .info-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 0.3px;
+  }
+
+  .info-item span:first-child {
+    font-size: 18px;
+  }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes zoomIn {
+    from { transform: scale(1.08); opacity: 0.8; }
+    to { transform: scale(1); opacity: 1; }
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 768px) {
+    .hero {
+      grid-template-columns: 1fr;
+      min-height: auto;
+    }
+
+    .hero-right {
+      height: 280px;
+      order: -1;
+    }
+
+    .hero-left {
+      padding: 40px 24px;
+    }
+
+    .gallery {
+      grid-template-columns: repeat(2, 1fr);
+      height: 320px;
+    }
+
+    .info-bar {
+      gap: 20px;
+      padding: 16px 20px;
+    }
+
+    .info-item {
+      font-size: 13px;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .hero-title {
+      font-size: 32px;
+    }
+
+    .gallery {
+      grid-template-columns: repeat(2, 1fr);
+      height: 280px;
+    }
+
+    .gallery-item:nth-child(3),
+    .gallery-item:nth-child(4) {
+      display: none;
+    }
+
+    .gallery {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+</style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-left">
+      <div class="badge">🎉 Félicitations !</div>
+
+      <h1 class="hero-title">
+        Merci pour<br>
+        votre <span>inscription !</span>
+      </h1>
+
+      <p class="hero-desc">
+        Votre demande d'inscription à la formation a bien été enregistrée ✅<br><br>
+        L'équipe de <strong>Dr. Ounnas Meriem</strong> va vous contacter très prochainement afin de valider votre place et vous envoyer les informations de paiement et de participation.
+      </p>
+
+      <div class="socials">
+        <!-- Instagram -->
+        <a href="https://instagram.com/dr.ounnas" target="_blank" class="social-btn" title="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/>
+          </svg>
+        </a>
+
+        <!-- WhatsApp -->
+        <a href="https://wa.me/213XXXXXXXXX" target="_blank" class="social-btn" title="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+            <path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.115 1.526 5.845L.057 23.927l6.243-1.637A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.891 0-3.667-.5-5.2-1.373l-.372-.221-3.862 1.013 1.031-3.76-.242-.386A9.953 9.953 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/>
+          </svg>
+        </a>
+
+        <!-- Facebook -->
+        <a href="https://facebook.com/dr.ounnas" target="_blank" class="social-btn" title="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+          </svg>
+        </a>
+
+        <!-- Location -->
+        <a href="https://maps.google.com" target="_blank" class="social-btn" title="Localisation">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+        </a>
+
+        <!-- Email -->
+        <a href="mailto:contact@drounnas.com" class="social-btn" title="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+            <polyline points="22,6 12,13 2,6"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <img src="ilg/IMG_7645 (2) (2).jpg" alt="Formation médicale PRP">
+    </div>
+  </section>
+
+  <!-- INFO BAR -->
+  <div class="info-bar">
+    <div class="info-item">
+      <span>📅</span>
+      <span>22 et 23 Mai 2026</span>
+    </div>
+    <div class="info-item">
+      <span>📍</span>
+      <span>QV5Q+JG Staoueli</span>
+    </div>
+    <div class="info-item">
+      <span>🎓</span>
+      <span>Attestation officielle incluse</span>
+    </div>
+    <div class="info-item">
+      <span>👩‍⚕️</span>
+      <span>Dr. Ounnas Meriem — spécialiste en orthopédie et traumatologie</span>
+    </div>
+  </div>
+
+  <!-- GALLERY -->
+  <div class="gallery">
+    <div class="gallery-item">
+      <img src="ilg/IMG_7644.JPG" alt="Formation médicale PRP">
+    </div>
+    <div class="gallery-item">
+      <img src="ilg/IMG_7640.JPG" alt="Tubes PRP">
+    </div>
+    <div class="gallery-item">
+      <img src="ilg/photo_2026-05-10_19-41-07.jpg" alt="Injection médicale">
+    </div>
+    <div class="gallery-item">
+      <img src="ilg/IMG_7645 (2) (2).jpg" alt="Conférence médicale">
+    </div>
+  </div>
+
+</body>
+</html>
